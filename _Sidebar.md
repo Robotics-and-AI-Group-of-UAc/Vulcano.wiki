@@ -1,1 +1,0 @@
-* [Início](https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/wiki/In%C3%ADcio)
