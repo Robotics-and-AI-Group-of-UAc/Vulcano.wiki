@@ -5,7 +5,7 @@
 
 | Quatro suportes motores: | Quatro whegs: |
 | ---------- | ------------------------ |
-| <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/suportemotor.jpg" alt="base" width=400> | <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/roda.jpg" alt="base" width=400> |
+| <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/suportemotor.jpg" alt="base" width=400> | <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/roda.png" alt="base" width=400> |
 
 
 
