@@ -4,7 +4,7 @@
 
 # Ligações electrónicas
 
-### Ligações dos motores aos controladores.
+## Ligações dos motores aos controladores.
 
 Pinos do esp32:<br>
 Motores esquerda:
