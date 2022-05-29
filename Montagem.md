@@ -13,3 +13,4 @@ Motores direita:
 Pinos **26** e **27**.<br>
 
 <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/ligamotores.png" alt="ligações motores" width=500px >
+<img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/ligamotores2.png" alt="ligações motores" width=500px >
