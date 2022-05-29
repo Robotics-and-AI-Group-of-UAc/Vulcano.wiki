@@ -6,4 +6,10 @@
 
 ### Ligações dos motores aos controladores.
 
-<img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/ligamotores.png" alt="ligações motores" width=400px >
+Pinos do esp32:
+Motores esquerda:
+Pinos 17 e 18.
+Motores direita:
+Pinos 26 e 27.
+
+<img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/ligamotores.png" alt="ligações motores" width=500px >
