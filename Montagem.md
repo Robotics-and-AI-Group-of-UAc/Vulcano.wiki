@@ -8,8 +8,8 @@
 
 Pinos do esp32:<br>
 Motores esquerda:
-Pinos 17 e 18.<br>
+Pinos **17** e **18**.<br>
 Motores direita:
-Pinos 26 e 27.<br>
+Pinos **26** e **27**.<br>
 
 <img src="https://github.com/Robotics-and-AI-Group-of-UAc/Vulcano/blob/main/docs/img/ligamotores.png" alt="ligações motores" width=500px >
